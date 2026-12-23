@@ -1,0 +1,24 @@
+# Never publish production backup or credential material
+.env
+.env.*
+!.env.example
+*.sql
+*.sql.*
+*.tar
+*.tar.*
+*.gz
+*.zip
+*.wpress
+*.daf
+*.pem
+*.key
+*.p12
+*.cnf
+cloudflare.ini
+wp-config.php
+backup-manifest.txt
+backup.sha256
+migration/
+lightsail-staging/
+private/
+screenshots/
